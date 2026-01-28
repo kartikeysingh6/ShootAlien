@@ -54,7 +54,7 @@ pip install pygame
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/ShootAlien.git
+git clone https://github.com/kartikeysingh6/ShootAlien.git
 cd ShootAlien
 ```
 
